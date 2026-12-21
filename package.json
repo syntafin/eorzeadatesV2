@@ -12,8 +12,8 @@
   },
   "dependencies": {
     "@nuxt/eslint": "^1.9.0",
-    "@nuxt/image": "^1.11.0",
-    "@nuxt/ui": "^3.3.2",
+    "@nuxt/image": "^2.2.1",
+    "@nuxt/ui": "^4.13.3",
     "eslint": "^9.34.0",
     "nuxt": "^4.6.2",
     "typescript": "^5.9.2",
